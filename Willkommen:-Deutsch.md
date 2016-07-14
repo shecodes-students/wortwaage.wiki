@@ -1,5 +1,5 @@
 Willkommen: Deutsch.
-In diesem Wiki finden Sie [Empfehlungen] und [Hintergründe] zu Verständlicher Sprache.
+In diesem Wiki finden Sie [[Empfehlungen|Empfehlungen]] und [Hintergründe] zu Verständlicher Sprache.
 
 Verständliche Sprache nutzt Elemente der [Leichten Sprache] und berücksichtigt [maschinelle Übersetzbarkeit].
 
