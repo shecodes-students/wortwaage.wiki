@@ -1,1 +1,1 @@
-Unser Wörterpool könnte aus dem [Basiswortschatz DaF] plus [international gut verständlichen Wörtern] bestehen. Außerdem schließt er [false friends] und [Partikelverben] nach Möglichkeit aus.
+Unser Wörterpool könnte aus dem [Basiswortschatz DaF] plus [international gut verständlichen Wörtern] bestehen. Außerdem schließt er [false friends] und [[Partikelverben|Partikelverben]] nach Möglichkeit aus.
